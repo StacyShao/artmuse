@@ -1,0 +1,23 @@
+[project]
+name = "artmuse"
+version = "0.1.0"
+description = "A Python client for the Harvard Art Museums API"
+readme = "README.md"
+license = "MIT"
+authors = [
+    { name = "Wenyi Shao", email = "stacyshao331@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "pandas>=3.1.2",
+    "requests>=2.34.2",
+]
+
+[build-system]
+requires = ["uv_build>=0.12.17,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
