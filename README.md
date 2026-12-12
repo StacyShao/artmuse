@@ -1,5 +1,7 @@
 # artmuse
 
+Documentation: https://artmuse.readthedocs.io/
+
 Harvard Art Museums has opened up its collections data, covering several types of resources: objects, persons, exhibitions, galleries, and publications. Each object record includes its date, culture, medium, classification, and associated people, along with color information extracted automatically by the system.
 
 When researchers want to pull metadata in bulk by period, culture, or medium, they currently have to deal with API keys, pagination, and nested JSON on their own. artmuse wraps all of that up and provides functions that filter by these criteria and return a tidy pandas DataFrame directly.
