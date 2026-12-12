@@ -7,7 +7,7 @@ build:
   jobs:
     install:
       - pip install uv
-      - uv sync --group docs
+      - UV_PROJECT_ENVIRONMENT=$READTHEDOCS_VIRTUALENV_PATH uv sync --group docs
 
 sphinx:
   configuration: docs/source/conf.py
