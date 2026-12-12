@@ -10,6 +10,7 @@ extensions = [
 ]
 
 autoapi_dirs = ["../../src"]
+autoapi_ignore = ["*/.ipynb_checkpoints/*"]
 
 html_theme = "sphinx_rtd_theme"
 
